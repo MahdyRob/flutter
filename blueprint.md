@@ -1,87 +1,48 @@
-# Privé By Nahila Hedayet - Website Blueprint
+# Privé by Nahila Hedayet - Website Blueprint
 
-## 1. Project Overview
+## Overview
 
-This document outlines the design, features, and technical plan for the development of a premium, elegant, and responsive website for "Privé By Nahila Hedayet," a bridal makeover salon. The goal is to create a digital presence that reflects the brand's luxurious and sophisticated aesthetic.
+This document outlines the design, features, and structure of the Privé by Nahila Hedayet website. The website is a sophisticated and elegant platform designed to showcase the interior design services of Nahila Hedayet. It is built with Flutter and features a modern, responsive design that is consistent across all pages.
 
-## 2. Style & Design Guide
+## Style and Design
 
-### Color Palette
-- **Primary/Neutrals:** Champagne (`#F7E7CE`), Ivory (`#FFFFF0`), Light Beige (`#F5F5DC`)
-- **Accent:** Rose Gold (`#B76E79`), Blush (`#EAC7C7`)
-- **Text/Deep Accent:** Charcoal (`#36454F`), Dark Taupe (`#483C32`)
-- **Background:** Soft off-white or a very light neutral.
+*   **Color Palette**:
+    *   Primary: Rose Gold (`#B76E79`)
+    *   Secondary: Blush (`#EAC7C7`)
+    *   Surface: Ivory (`#FFFFF0`)
+    *   Background: Champagne (`#F7E7CE`)
+    *   Text: Charcoal (`#36454F`), Taupe (`#483C32`)
+*   **Typography**:
+    *   Headings: `Playfair Display` (serif, elegant)
+    *   Body: `Lato` (sans-serif, clean)
+*   **Overall Aesthetic**: Modern, luxurious, and timeless. The design emphasizes clean lines, beautiful imagery, and a user-friendly interface.
 
-### Typography
-- **Headings & Brand Name:** A refined, elegant serif font.
-  - **Choice:** `Playfair Display` or `Cormorant Garamond` from Google Fonts.
-- **Body Text:** A clean, highly-readable sans-serif font.
-  - **Choice:** `Lato` or `Montserrat` from Google Fonts.
+## Implemented Features
 
-### UI Components
-- **Buttons:** Prominent but elegant CTA buttons with a solid fill (Rose Gold or Charcoal) and clean typography. On hover, they will have a subtle glow or lift effect.
-- **Cards (Services):** Cards with a soft, multi-layered drop shadow to look "lifted." On hover, the shadow will deepen, and a border may appear.
-- **Forms (Contact):** Minimalist design with clear labels and styled input fields that match the theme.
-- **Icons:** Subtle and elegant iconography, potentially from FontAwesome.
+*   **Consistent Layout**: A `MainLayout` widget provides a consistent header (AppBar) and footer across all pages.
+*   **Navigation**: A clear and intuitive navigation bar in the AppBar allows users to easily navigate between pages.
+*   **Routing**: `go_router` is used for declarative routing, enabling seamless navigation and deep linking.
+*   **Responsive Design**: The layout is designed to be responsive and adapt to different screen sizes, ensuring a great experience on both web and mobile.
+*   **Theming**: A centralized theme is used to maintain a consistent look and feel throughout the app. A `ThemeProvider` is implemented to allow for future theme toggling (e.g., light/dark mode).
+*   **Hover Effects**: Interactive hover effects are used on service cards and portfolio items to enhance the user experience.
 
-## 3. Page Architecture & Features
+## Page Structure
 
-### Navigation
-A top navigation bar will provide access to the main pages. On mobile, it will collapse into a hamburger menu. A comprehensive footer will be on every page.
+*   **`HomePage`**: A full-screen hero section with a background image, a title, a subtitle, and a call-to-action button.
+*   **`AboutPage`**: A two-column layout with an image on the left and a bio and accolades on the right.
+*   **`ServicesPage`**: A grid of service cards, each with an icon, title, and description.
+*   **`PortfolioPage`**: A responsive grid of portfolio items, each with an image and a hover effect that reveals the project title and description.
+*   **`TestimonialsPage`**: A list of testimonial cards, each with a client photo, quote, and name.
+*   **`ContactPage`**: A two-column layout with contact information on the left and a contact form on the right.
 
-- **/ (Home):** Hero section, brief intro, featured services/portfolio highlights.
-- **/services:** Detailed breakdown of makeover packages.
-- **/portfolio:** A gallery of real brides and makeup looks.
-- **/testimonials:** Customer reviews to build trust.
-- **/about:** The story behind the artist and the salon.
-- **/contact:** Booking form and contact information.
+## Current Task: Initial Development
 
-### Page-by-Page Details
-
-#### Home Page
-- **Hero Section:** Full-width placeholder for a background video or image slider.
-- **Overlay:** The salon name "Privé By Nahila Hedayet" and tagline "Where Bridal Dreams Come Alive" in the elegant serif font.
-- **Content:** A brief welcome message and calls-to-action to view the portfolio or book a session.
-
-#### Services Page
-- **Layout:** A grid or wrapped layout of visually distinct `Card` components.
-- **Interactivity:** On hover, cards will lift and show a subtle accent color. Clicking could reveal a modal or navigate to a detailed page (initially, details will appear on hover/click within the same page).
-
-#### Portfolio/Gallery Page
-- **Layout:** Masonry-style grid to showcase images of varying sizes.
-- **Functionality:** Clicking a thumbnail will open a full-screen lightbox overlay to display the high-resolution image.
-
-#### Testimonials Page
-- **Layout:** A vertically scrolling list.
-- **Styling:** Each testimonial will be presented in a styled block with the quote, the bride's name, and a small (placeholder) portrait.
-
-#### Contact/Booking Page
-- **Form:** A clean, easy-to-use form for booking inquiries.
-- **Fields:** Name, Email, Phone Number, Event Date, Message.
-- **Information:** Salon address, a map embed (placeholder), phone number, and email will be clearly displayed.
-
-#### About Us Page
-- **Content:** A section titled "Meet Nahila Hedayet" with a professional photo and a bio.
-- **Philosophy:** Text describing the salon's mission and approach to bridal beauty.
-
-## 4. Technical Plan
-
-- **Framework:** Flutter Web
-- **Dependencies:**
-  - `google_fonts`: For typography.
-  - `go_router`: For declarative routing.
-  - `provider`: For theme and state management.
-  - `flutter_staggered_grid_view`: For the portfolio gallery.
-  - `font_awesome_flutter`: For social media and other icons.
-  - `video_player`: (Optional, for hero video).
-- **Structure:**
-  - `lib/main.dart`: App entry point, theme definition, router configuration.
-  - `lib/pages/`: Directory for all main page widgets.
-  - `lib/widgets/`: Directory for shared/reusable widgets (e.g., `CustomAppBar`, `Footer`).
-  - `assets/`: For local images, fonts, or videos.
-
-## 5. Current Task: Initial Project Setup
-
-- **Action:** Add required dependencies to `pubspec.yaml`.
-- **Action:** Create the main application structure in `lib/main.dart`, including the theme and router.
-- **Action:** Create placeholder files for all pages and widgets.
+*   **Status**: Completed
+*   **Steps Taken**:
+    1.  Created the basic Flutter application structure.
+    2.  Set up the color palette, typography, and theme.
+    3.  Implemented the main layout with a consistent AppBar and footer.
+    4.  Set up routing using `go_router`.
+    5.  Created all the main pages with their initial content and design.
+    6.  Added responsive elements to the portfolio and services pages.
+    7.  Fixed all initial analysis errors and warnings.

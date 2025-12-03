@@ -16,7 +16,7 @@ void main() {
   runApp(
     ChangeNotifierProvider(
       create: (context) => ThemeProvider(),
-      child: const PrivéApp(),
+      child: const PriveApp(),
     ),
   );
 }
@@ -31,8 +31,8 @@ class ThemeProvider with ChangeNotifier {
   }
 }
 
-class PrivéApp extends StatelessWidget {
-  const PrivéApp({super.key});
+class PriveApp extends StatelessWidget {
+  const PriveApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -61,11 +61,9 @@ class PrivéApp extends StatelessWidget {
         brightness: Brightness.light,
         primary: primarySeedColor,
         secondary: const Color(0xFFEAC7C7), // Blush
-        background: const Color(0xFFF7E7CE), // Champagne
         surface: const Color(0xFFFFFFF0), // Ivory
         onPrimary: Colors.white,
         onSecondary: const Color(0xFF36454F),
-        onBackground: const Color(0xFF36454F),
         onSurface: const Color(0xFF36454F),
         onError: Colors.red,
       ),
@@ -88,7 +86,7 @@ class PrivéApp extends StatelessWidget {
     );
 
     return MaterialApp.router(
-      title: 'Privé By Nahila Hedayet',
+      title: 'Prive By Nahila Hedayet',
       theme: lightTheme,
       darkTheme: lightTheme, // Same theme for now
       themeMode: Provider.of<ThemeProvider>(context).themeMode,

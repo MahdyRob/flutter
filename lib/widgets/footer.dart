@@ -8,7 +8,7 @@ class Footer extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.all(20),
-      color: Theme.of(context).colorScheme.background.withOpacity(0.5),
+      color: Theme.of(context).colorScheme.surface.withAlpha(128),
       child: const Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: <Widget>[
